@@ -1,20 +1,10 @@
 # Start Framework
 
-The Start Framework landing page rebuilt as a single-page React app, with client-side
-routing between Home, About, Portfolio and Contact sections. Originally a Bootstrap
-theme exercise, reworked into clean React components.
+A Bootstrap-era landing page rebuilt as a React single-page app. Four routed sections, a portfolio gallery and a theme playground that copies the CSS for the colour you pick.
 
 **Live demo:** https://malakmo7amed309.github.io/start-framework/
 
-## Screenshots
-
-| Home | Contact |
-| --- | --- |
-| ![Home](docs/screenshot-home.png) | ![Contact](docs/screenshot-contact.png) |
-
-| Mobile |
-| --- |
-| ![Mobile](docs/screenshot-mobile.png) |
+![Screenshot](docs/screenshot.png)
 
 ## Features
 
@@ -47,7 +37,3 @@ Production build:
 npm run build
 npm run preview
 ```
-
-## Author
-
-Malak Mohamed - [GitHub](https://github.com/malakmo7amed309)
